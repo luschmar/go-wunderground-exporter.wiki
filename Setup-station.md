@@ -5,5 +5,5 @@
 | eurochron    | EFWS2900  |           | yes     |
 
 
-## Setup with WS View
+# Setup with WS View
 
